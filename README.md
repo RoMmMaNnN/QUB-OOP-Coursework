@@ -1,7 +1,3 @@
-<<<<<<< HEAD
-# Queen-s_University_Belfast
-I will collect here projects for university
-=======
 # CSC1029 – Object Oriented Programming  
 ## Individual Project: Photo Management System  
 **Queen's University Belfast | Year 1**
@@ -88,12 +84,3 @@ java -cp bin part01.QUBImages
 javac -cp CSC1029Console.jar -d bin src/part01/*.java src/part02/*.java
 java -cp bin;CSC1029Console.jar part02.QUBMediaImages
 ```
-
----
-
-## Author
-
-Student submission for CSC1029 Object Oriented Programming  
-School of Electronics, Electrical Engineering and Computer Science  
-Queen's University Belfast
->>>>>>> master
